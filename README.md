@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | `entitlements.json` | 推广登记 | ceiling 的单位为演练数量单位。同一份额可有新旧两个凭据代次，id 是清算专用编号。 |
 | `presentations.json` | 持证证明方 | local_ref 只可在本站识别；settlement_ref 是份额清算方可解读的合成引用。 |
-| `counter_events.json` | 各领用网点 | reserve、deliver、close 和 return 是柜台确认的不同事实。 |
+| `counter_events.json` | 各领用网点 | reserve 为备货请求，close 为撤销申请，not_delivered 为柜台确定未交货。deliver 和 return 为柜台已经确认的实际交付和部分退货。 |
 | `credential_changes.json` | 登记机构 | lost_and_replaced 停用旧凭据，withdraw_entitlement 终止指定份额的后续使用。 |
 | `merchant_terms.json` | 网点协议 | operator 是获准在本站办理的已核实身份引用。 |
 
