@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ps-1",
+    "credential": "vc-11",
+    "site": "store-a",
+    "transaction": "t-1",
+    "local_ref": "a-local1",
+    "settlement_ref": "e-1",
+    "proof_time": 20
+  },
+  {
+    "id": "ps-2",
+    "credential": "vc-11",
+    "site": "store-b",
+    "transaction": "t-2",
+    "local_ref": "b-local4",
+    "settlement_ref": "e-1",
+    "proof_time": 21
+  },
+  {
+    "id": "ps-3",
+    "credential": "vc-14",
+    "site": "store-b",
+    "transaction": "t-3",
+    "local_ref": "b-local8",
+    "settlement_ref": "e-1",
+    "proof_time": 33
+  },
+  {
+    "id": "ps-4",
+    "credential": "vc-21",
+    "site": "store-a",
+    "transaction": "t-4",
+    "local_ref": "a-local2",
+    "settlement_ref": "e-2",
+    "proof_time": 34
+  },
+  {
+    "id": "ps-5",
+    "credential": "vc-31",
+    "site": "store-a",
+    "transaction": "t-5",
+    "local_ref": "a-local3",
+    "settlement_ref": "e-3",
+    "proof_time": 34
+  }
+]

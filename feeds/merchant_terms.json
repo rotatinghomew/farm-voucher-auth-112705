@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mt-1",
+    "site": "store-a",
+    "season": "rain-27",
+    "product": "urea",
+    "operator": "p21",
+    "active_to": 65
+  },
+  {
+    "id": "mt-2",
+    "site": "store-b",
+    "season": "rain-27",
+    "product": "urea",
+    "operator": "p27",
+    "active_to": 65
+  },
+  {
+    "id": "mt-3",
+    "site": "store-a",
+    "season": "rain-27",
+    "product": "dap",
+    "operator": "p22",
+    "active_to": 65
+  },
+  {
+    "id": "mt-4",
+    "site": "store-b",
+    "season": "dry-28",
+    "product": "urea",
+    "operator": "p27",
+    "active_to": 66
+  }
+]

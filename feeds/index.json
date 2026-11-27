@@ -1,0 +1,12 @@
+{
+  "time_origin": "2026-11-27T00:00:00Z",
+  "time_unit": "minute",
+  "sample_ref": "counter_events/ev-3",
+  "sources": {
+    "entitlements": "推广登记",
+    "presentations": "持证证明方",
+    "counter_events": "各领用网点",
+    "credential_changes": "登记机构",
+    "merchant_terms": "网点协议"
+  }
+}

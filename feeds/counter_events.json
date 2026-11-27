@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ev-1",
+    "transaction": "t-1",
+    "site": "store-a",
+    "proof": "ps-1",
+    "kind": "reserve",
+    "quantity": 75,
+    "occurred": 22,
+    "received": 22
+  },
+  {
+    "id": "ev-2",
+    "transaction": "t-2",
+    "site": "store-b",
+    "proof": "ps-2",
+    "kind": "reserve",
+    "quantity": 60,
+    "occurred": 23,
+    "received": 23
+  },
+  {
+    "id": "ev-3",
+    "transaction": "t-1",
+    "site": "store-a",
+    "proof": "ps-1",
+    "kind": "deliver",
+    "quantity": 55,
+    "occurred": 29,
+    "received": 45
+  },
+  {
+    "id": "ev-4",
+    "transaction": "t-1",
+    "site": "store-a",
+    "proof": "ps-1",
+    "kind": "close",
+    "quantity": 0,
+    "occurred": 30,
+    "received": 37
+  },
+  {
+    "id": "ev-5",
+    "transaction": "t-3",
+    "site": "store-b",
+    "proof": "ps-3",
+    "kind": "reserve",
+    "quantity": 40,
+    "occurred": 34,
+    "received": 35
+  },
+  {
+    "id": "ev-6",
+    "transaction": "t-4",
+    "site": "store-a",
+    "proof": "ps-4",
+    "kind": "reserve",
+    "quantity": 30,
+    "occurred": 35,
+    "received": 35
+  },
+  {
+    "id": "ev-7",
+    "transaction": "t-1",
+    "site": "store-a",
+    "proof": "ps-1",
+    "kind": "return",
+    "quantity": 10,
+    "occurred": 50,
+    "received": 51
+  }
+]
