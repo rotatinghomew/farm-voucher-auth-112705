@@ -68,5 +68,35 @@
     "quantity": 10,
     "occurred": 50,
     "received": 51
+  },
+  {
+    "id": "ev-8",
+    "transaction": "t-2",
+    "site": "store-b",
+    "proof": "ps-2",
+    "kind": "not_delivered",
+    "quantity": 0,
+    "occurred": 25,
+    "received": 27
+  },
+  {
+    "id": "ev-9",
+    "transaction": "t-4",
+    "site": "store-a",
+    "proof": "ps-4",
+    "kind": "deliver",
+    "quantity": 20,
+    "occurred": 36,
+    "received": 40
+  },
+  {
+    "id": "ev-10",
+    "transaction": "t-4",
+    "site": "store-a",
+    "proof": "ps-4",
+    "kind": "return",
+    "quantity": 8,
+    "occurred": 45,
+    "received": 46
   }
 ]
